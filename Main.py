@@ -38,16 +38,13 @@ from sklearn.metrics import precision_recall_fscore_support, accuracy_score
 from tensorflow.keras.preprocessing.sequence import pad_sequences  
 from tensorflow.keras.callbacks import EarlyStopping
 
-
 main = Tk()
 main.title("Fraudulent Job Advertisement Detection Using Machine Learning")
 main.geometry("1300x1200")
 
-
 status_var = StringVar()
 status_label = Label(main, textvariable=status_var, font=('times', 12, 'italic'), fg='blue')
 status_label.place(x=100, y=200)
-
 
 #main.config(bg="black")
 global filename
